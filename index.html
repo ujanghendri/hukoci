@@ -1,54 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-  <title>Sistem Informasi & Administrasi Hukoci RW 13</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistem Informasi & Administrasi RW Hukoci 13</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+    .frame-wrap {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+    iframe {
+      width: 100%;
+      /* Geser ke atas untuk menyembunyikan banner Google Apps Script */
+      height: calc(100% + 44px);
+      margin-top: -44px;
+      border: none;
+      display: block;
+    }
+  </style>
 </head>
 <body>
-  <iframe 
-    src="https://script.google.com/macros/s/AKfycbzxtM_smR0lBxTy_Xn36DvsmgFRxNkmZ-hJ8ObiUvd_tYE_LTXvdsrSRBEEY11bRwjH5A/exec"
-    width="100%"
-    height="100%"
-    allowfullscreen="true"
-    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: none;">
-  </iframe>
-
-  <script>
-    window.onload = function() {
-      document.querySelector('iframe')
-        .requestFullscreen()
-        .catch((err) => {
-          console.error('Error attempting to enable full-screen mode:', err.message);
-        });
-    };
-
-    <div class="flex items-center gap-2">
-        <button id="btnAuthAction" onclick="openLoginModal()" class="bg-white text-emerald-700 px-3 py-1.5 rounded-lg text-sm font-semibold shadow hover:bg-emerald-50">
-          <i class="fa-solid fa-right-to-bracket mr-1"></i> Login
-        </button>
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded hover:bg-white/15">
-          <i class="fa-solid fa-bars text-xl"></i>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div id="mobileMenu" class="hidden lg:hidden bg-emerald-800 px-4 py-3 grid grid-cols-2 gap-2 text-sm">
-      <button onclick="switchPublicPage('beranda');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Beranda</button>
-      <button onclick="switchPublicPage('umkm');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">UMKM</button>
-      <button onclick="switchPublicPage('ronda');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Jadwal Ronda</button>
-      <button onclick="switchPublicPage('berita');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Berita</button>
-      <button onclick="switchPublicPage('struktur');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Struktur Organisasi</button>
-      <button onclick="switchPublicPage('pengumuman');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Pengumuman</button>
-      <button onclick="switchPublicPage('layanan');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Layanan</button>
-      <button onclick="switchPublicPage('kontak');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Kontak</button>
-      <button onclick="switchPublicPage('syarat');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10 col-span-2">Syarat & Ketentuan</button>
-    </div>
-
- <!-- Smartphone-friendly scrollable tab bar -->
-      <div id="portalTabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-4"></div>
-  </script>
-
-  
-  
+  <div class="frame-wrap">
+    <iframe src="https://script.google.com/macros/s/AKfycbzxtM_smR0lBxTy_Xn36DvsmgFRxNkmZ-hJ8ObiUvd_tYE_LTXvdsrSRBEEY11bRwjH5A/exec" allow="clipboard-write"></iframe>
+  </div>
 </body>
 </html>
