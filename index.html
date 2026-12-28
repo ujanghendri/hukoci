@@ -21,5 +21,32 @@
         });
     };
   </script>
+
+  <div class="flex items-center gap-2">
+        <button id="btnAuthAction" onclick="openLoginModal()" class="bg-white text-emerald-700 px-3 py-1.5 rounded-lg text-sm font-semibold shadow hover:bg-emerald-50">
+          <i class="fa-solid fa-right-to-bracket mr-1"></i> Login
+        </button>
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded hover:bg-white/15">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-emerald-800 px-4 py-3 grid grid-cols-2 gap-2 text-sm">
+      <button onclick="switchPublicPage('beranda');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Beranda</button>
+      <button onclick="switchPublicPage('umkm');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">UMKM</button>
+      <button onclick="switchPublicPage('ronda');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Jadwal Ronda</button>
+      <button onclick="switchPublicPage('berita');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Berita</button>
+      <button onclick="switchPublicPage('struktur');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Struktur Organisasi</button>
+      <button onclick="switchPublicPage('pengumuman');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Pengumuman</button>
+      <button onclick="switchPublicPage('layanan');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Layanan</button>
+      <button onclick="switchPublicPage('kontak');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10">Kontak</button>
+      <button onclick="switchPublicPage('syarat');toggleMobileMenu()" class="text-left py-1.5 px-2 rounded hover:bg-white/10 col-span-2">Syarat & Ketentuan</button>
+    </div>
+
+ <!-- Smartphone-friendly scrollable tab bar -->
+      <div id="portalTabs" class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-4"></div>
+  
 </body>
 </html>
